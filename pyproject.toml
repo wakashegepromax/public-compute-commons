@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "public-compute-commons"
+version = "0.1.0"
+description = "A toolkit small nonprofits, clinics, and community groups can run and govern themselves"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Obi Obi" }]
+
+[project.scripts]
+pcc = "pcc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
